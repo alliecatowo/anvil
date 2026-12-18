@@ -1,5 +1,7 @@
 # Anvil
 
+[![CI](https://github.com/alliecatowo/anvil/actions/workflows/ci.yml/badge.svg)](https://github.com/alliecatowo/anvil/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+
 Anvil is a macOS app built with SwiftUI and modular local Swift packages. This repo is app-first: the primary development entry point is [`Anvil.xcodeproj`](Anvil.xcodeproj), not the repo folder and not a root Swift package workspace.
 
 ## Roadmap and Status
@@ -101,3 +103,7 @@ If Xcode or Swift look outdated in Terminal, make sure the active developer dire
 ```bash
 sudo xcode-select -s /Applications/Xcode.app/Contents/Developer
 ```
+
+## License
+
+[MIT](LICENSE)
